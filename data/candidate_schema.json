@@ -1,0 +1,195 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "India Runs Candidate Profile",
+    "description": "Schema for candidate profiles in the India Runs Data & AI Challenge dataset",
+    "type": "object",
+    "required": [
+        "candidate_id",
+        "profile",
+        "career_history",
+        "skills"
+    ],
+    "properties": {
+        "candidate_id": {
+            "type": "string",
+            "pattern": "^CAND_[0-9]{7}$",
+            "description": "Unique identifier for the candidate"
+        },
+        "profile": {
+            "type": "object",
+            "required": [
+                "current_title"
+            ],
+            "properties": {
+                "current_title": {
+                    "type": "string"
+                },
+                "years_of_experience": {
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "location": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "country": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "headline": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            }
+        },
+        "career_history": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "required": [
+                    "title",
+                    "company"
+                ],
+                "properties": {
+                    "title": {
+                        "type": "string"
+                    },
+                    "company": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "duration_months": {
+                        "type": [
+                            "integer",
+                            "null"
+                        ]
+                    },
+                    "is_current": {
+                        "type": "boolean",
+                        "default": false
+                    },
+                    "industry": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "company_size": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "start_date": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "end_date": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    }
+                }
+            }
+        },
+        "education": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "degree": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "field_of_study": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "institution": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "graduation_year": {
+                        "type": [
+                            "integer",
+                            "null"
+                        ]
+                    },
+                    "gpa": {
+                        "type": [
+                            "number",
+                            "null"
+                        ]
+                    }
+                }
+            }
+        },
+        "skills": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "redrob_signals": {
+            "type": "object",
+            "properties": {
+                "recruiter_response_rate": {
+                    "type": [
+                        "number",
+                        "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 1
+                },
+                "open_to_work_flag": {
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "notice_period_days": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "github_activity_score": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                },
+                "willing_to_relocate": {
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                }
+            }
+        }
+    }
+}

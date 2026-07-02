@@ -1,0 +1,33 @@
+Senior AI Engineer — Job Description
+Company
+TalentLens AI, a cutting-edge recruitment intelligence startup based in Bengaluru, India. We build multi-agent AI systems that transform how enterprises discover and evaluate technical talent.
+Role Overview
+We are looking for a Senior AI Engineer to design, build, and deploy production-grade machine learning systems that power our intelligent candidate ranking platform. You will work across the full ML lifecycle — from data ingestion and feature engineering to model training, evaluation, and real-time serving.
+Key Responsibilities
+Design and implement end-to-end ML pipelines for candidate-job matching using semantic similarity and NLP
+Build and maintain RAG (Retrieval-Augmented Generation) systems using vector databases (ChromaDB, Pinecone)
+Develop multi-agent orchestration systems using LangChain and custom agent frameworks
+Fine-tune large language models for domain-specific tasks (resume parsing, JD understanding)
+Own the MLOps lifecycle: experiment tracking, model versioning, A/B testing, and monitoring
+Build FastAPI-based microservices for real-time model inference
+Collaborate with product and engineering teams to translate business requirements into ML solutions
+Mentor junior engineers and establish ML engineering best practices
+Required Qualifications
+5+ years of professional software engineering experience, with 3+ years focused on ML/AI
+Strong proficiency in Python, PyTorch or TensorFlow
+Production experience with LLMs (OpenAI, Anthropic, or open-source models)
+Experience with vector databases and embedding models
+Solid understanding of NLP: transformers, attention mechanisms, fine-tuning strategies
+Experience with cloud platforms (AWS/GCP) and containerization (Docker, Kubernetes)
+Strong software engineering fundamentals: testing, CI/CD, code review
+B.Tech/M.Tech/Ph.D. in Computer Science, AI, or related field from a reputed institution
+Preferred Qualifications
+Experience with multi-agent systems and tool-augmented LLMs
+Contributions to open-source ML projects
+Published research in NLP, IR, or RecSys
+Experience in the HR-tech or recruitment domain
+Proficiency in Go or Rust for high-performance services
+Location & Compensation
+Location: Bengaluru, India (Hybrid — 3 days in-office)
+Compensation: ₹35L–₹65L per annum + ESOPs
+Notice Period Preference: Immediate to 30 days

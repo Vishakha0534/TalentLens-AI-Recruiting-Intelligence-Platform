@@ -1,0 +1,29 @@
+Submission Specification
+Output Format
+Your submission must be a CSV file with the following columns:
+Ranking Rules
+Candidates must be ranked by descending score
+Ties are broken alphabetically by candidate_id
+All candidates in the dataset must appear in the output
+Honeypot profiles should receive low scores but must not be excluded
+Reasoning must reference specific candidate attributes
+Constraints
+Solution must run on CPU-only environments
+No network access during ranking execution
+Maximum execution time: 5 minutes for full dataset
+Python 3.10+ required
+Column
+Type
+Description
+candidate_id
+string
+The unique CAND_XXXXXXX identifier
+rank
+integer
+1-based rank (1 = best match)
+score
+float
+Confidence score between 0.0 and 1.0
+reasoning
+string
+Natural language explanation for the ranking

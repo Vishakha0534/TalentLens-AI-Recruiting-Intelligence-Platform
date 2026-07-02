@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Poetry/Pipenv
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Databases & Environments
+.env
+.env.local
+.env.*.local
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+/frontend/dist
+/frontend/build
+.eslintcache
+.stylelintcache
+.docusaurus
+.rush
+.pnpm-debug.log*
+.yarn-debug.log*
+.yarn-error.log*
+.pnpm-store
+
+# IDEs & System
+.DS_Store
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.log
+
+# Docker
+.docker

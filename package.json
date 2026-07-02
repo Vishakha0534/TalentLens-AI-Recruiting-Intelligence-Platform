@@ -1,0 +1,21 @@
+{
+    "name": "talentlens-monorepo",
+    "version": "1.0.0",
+    "private": true,
+    "description": "TalentLens AI-Powered Recruiting Intelligence Platform",
+    "workspaces": [
+        "frontend"
+    ],
+    "scripts": {
+        "install:all": "npm install && cd frontend && npm install",
+        "dev:backend": "cd backend && uvicorn app.main:app --reload --port 8000",
+        "dev:frontend": "cd frontend && npm run dev",
+        "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+        "build:frontend": "cd frontend && npm run build",
+        "test:backend": "cd backend && pytest",
+        "test:frontend": "cd frontend && npm run test"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
